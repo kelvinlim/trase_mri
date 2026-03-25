@@ -4,3 +4,7 @@ __pycache__/
 *.db
 *.csv
 .DS_Store
+
+.claude/
+
+.env

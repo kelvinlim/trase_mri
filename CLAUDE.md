@@ -33,6 +33,11 @@ python db/ingest.py --excel path.xlsx --db path.db
 
 # Start the API server (interactive docs at http://127.0.0.1:8000/docs)
 uvicorn api.main:app --reload
+
+# Chat with the database using a local LLM (requires Ollama)
+python chat.py                          # default: qwen3:8b
+python chat.py --model qwen3:235b-a22b  # larger model
+python chat.py --think                  # show chain-of-thought
 ```
 
 ## Database Schema (db/schema.sql)
@@ -56,6 +61,7 @@ Key relationships:
 - `SpreadsheetAnalysis.md` — Documents workbook structure, join paths, and phased plan
 - `mcp_server/server.py` — MCP server exposing database as Claude Code tools
 - `.mcp.json` — MCP server config for Claude Code (auto-detected)
+- `chat.py` — Local LLM chat client (Ollama + MCP) for querying the database
 - `profile_mri_data.py` — Legacy profiling script (predates SQLite ingestion)
 
 ## API Endpoints
