@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "trase-mri": {
+      "command": "/Users/kolim/Projects/trase_mri/.venv/bin/python",
+      "args": ["/Users/kolim/Projects/trase_mri/mcp_server/server.py"]
+    }
+  }
+}
