@@ -36,7 +36,7 @@ uvicorn api.main:app --reload
 
 # Chat with the database using a local LLM (requires Ollama)
 python chat.py                          # default: qwen3:8b
-python chat.py --model qwen3:235b-a22b  # larger model
+python chat.py --model llama3.3:70b-instruct-q4_0  # larger model
 python chat.py --think                  # show chain-of-thought
 ```
 
